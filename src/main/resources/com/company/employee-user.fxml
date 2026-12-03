@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="20" styleClass="main-container" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.EmployeeUserController">
+
+    <padding>
+        <Insets bottom="20" left="25" right="25" top="20" />
+    </padding>
+
+    <!-- HEADER -->
+    <HBox alignment="CENTER_LEFT">
+        <Label styleClass="page-title" text="My Profile" />
+    </HBox>
+
+    <!-- DATA PANEL -->
+    <VBox spacing="15" styleClass="filter-panel">
+
+        <Label styleClass="section-title" text="Personal information" />
+      <ScrollPane prefHeight="570.0" prefWidth="309.0" fitToWidth="true" style="-fx-background-color: white;">
+         <content>
+      
+              <GridPane hgap="25" style="-fx-background-color: white;" vgap="35">
+      
+                  <columnConstraints>
+                      <ColumnConstraints prefWidth="300.0" />
+                      <ColumnConstraints hgrow="ALWAYS" />
+                  </columnConstraints>
+      
+                  <rowConstraints>
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                      <RowConstraints />
+                  </rowConstraints>
+      
+                  <!-- Tags -->
+                  <Label styleClass="profile-label" text="Job position:" GridPane.rowIndex="0" />
+                  <Label styleClass="profile-label" text="Job category:" GridPane.rowIndex="1" />
+                  <Label styleClass="profile-label" text="National ID:" GridPane.rowIndex="2" />
+                  <Label styleClass="profile-label" text="Name:" GridPane.rowIndex="3" />
+                  <Label styleClass="profile-label" text="Last names:" GridPane.rowIndex="4" />
+                  <Label styleClass="profile-label" text="Corporate email:" GridPane.rowIndex="5" />
+                  <Label styleClass="profile-label" text="Personal email:" GridPane.rowIndex="6" />
+                  <Label styleClass="profile-label" text="Phone:" GridPane.rowIndex="7" />
+                  <Label styleClass="profile-label" text="Address:" GridPane.rowIndex="8" />
+                  <Label styleClass="profile-label" text="Social Security Number:" GridPane.rowIndex="9" />
+                  <Label styleClass="profile-label" text="Date of birth:" GridPane.rowIndex="10" />
+                  <Label styleClass="profile-label" text="Date of employment:" GridPane.rowIndex="11" />
+                  <Label styleClass="profile-label" text="Date of termination:" GridPane.rowIndex="12" />
+                  <Label styleClass="profile-label" text="Employment status:" GridPane.rowIndex="13" />
+      
+                  <!-- Values -->
+                  <Label fx:id="lblJobPosition" styleClass="profile-value" GridPane.columnIndex="1" />
+                  <Label fx:id="lblJobCategory" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  <Label fx:id="lblNationalId" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  <Label fx:id="lblName" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  <Label fx:id="lblLastNames" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <Label fx:id="lblEmailCorp" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                  <Label fx:id="lblPersonalEmail" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+                  <Label fx:id="lblPhone" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+                  <Label fx:id="lblAddress" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+                  <Label fx:id="lblSocialSecurityNumber" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+                  <Label fx:id="lblBirthDate" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+                  <Label fx:id="lblStartDate" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="11" />
+                  <Label fx:id="lblEndDate" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="12" />
+                  <Label fx:id="lblEmploymentStatus" styleClass="profile-value" GridPane.columnIndex="1" GridPane.rowIndex="13" />
+      
+              </GridPane>
+         </content>
+      </ScrollPane>
+
+    </VBox>
+
+</VBox>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20"
+      styleClass="main-container"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.company.controller.EmployeeReservationController">
+
+    <padding>
+        <Insets top="20" right="25" bottom="20" left="25"/>
+    </padding>
+
+    <!-- HEADER -->
+    <HBox alignment="CENTER_LEFT">
+        <Label text="Reservation history"
+               styleClass="page-title"/>
+    </HBox>
+
+    <!-- FILTERS -->
+    <VBox spacing="10" styleClass="filter-panel">
+
+        <Label text="Search and filters"
+               styleClass="section-title"/>
+
+        <HBox spacing="10">
+
+            <ComboBox fx:id="cbFilter"
+                      prefWidth="180"/>
+
+            <TextField fx:id="txtSearch"
+                       HBox.hgrow="ALWAYS"
+                       promptText="Search reservation"/>
+
+            <Button text="Search"
+                    onAction="#applyFilter"
+                    styleClass="btn-primary"/>
+
+            <Button text="Clean"
+                    onAction="#clearFilter"
+                    styleClass="btn-danger"/>
+
+        </HBox>
+
+    </VBox>
+
+    <!-- BUTTONS -->
+    <HBox spacing="10">
+        <Button fx:id="btnEditKilometers"
+                text="Add kilometers"
+                onAction="#onEditKilometers"
+                styleClass="btn-primary"/>
+
+    </HBox>
+
+    <!-- TABLE -->
+    <TableView fx:id="tableReservations"
+               VBox.vgrow="ALWAYS"
+               styleClass="data-table">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         text="ID"
+                         prefWidth="80"/>
+
+            <TableColumn fx:id="colLicensePlate"
+                         text="License plate"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colStartDate"
+                         text="Date Start"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colEndDate"
+                         text="Date End"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colKilometers"
+                         text="Kilometers"
+                         prefWidth="100"/>
+
+            <TableColumn fx:id="colPurpose"
+                         text="Purpose"
+                         prefWidth="250"/>
+
+            <TableColumn fx:id="colStatus"
+                         text="Status"
+                         prefWidth="120"/>
+
+        </columns>
+    </TableView>
+
+</VBox>

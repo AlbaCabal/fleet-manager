@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="auth-container" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.LoginController">
+
+    <VBox alignment="CENTER" prefHeight="184.0" prefWidth="289.0" styleClass="auth-card">
+
+        <Label styleClass="auth-title" text="Log in" />
+        <Label styleClass="auth-subtitle" text="Log in to your account" />
+
+        <TextField fx:id="txtUser" promptText="User" styleClass="auth-field" />
+        <PasswordField fx:id="txtPassword" promptText="Password" styleClass="auth-field" />
+
+        <Button maxWidth="Infinity" onAction="#login" styleClass="btn-primary" text="Enter" />
+
+        <Label fx:id="lblError" styleClass="error-label" />
+
+    </VBox>
+
+</StackPane>

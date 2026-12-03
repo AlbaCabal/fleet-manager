@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15"
+      styleClass="modal-card"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.company.controller.ReservationModalController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20"/>
+    </padding>
+
+    <Label fx:id="lblTitle" styleClass="modal-title"/>
+
+    <GridPane hgap="12" vgap="10">
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="160"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="ID*:" styleClass="form-label" GridPane.rowIndex="0"/>
+        <Label text="License plate*:" styleClass="form-label" GridPane.rowIndex="1"/>
+        <Label text="Employee*:" styleClass="form-label" GridPane.rowIndex="2"/>
+        <Label text="Start date*:" styleClass="form-label" GridPane.rowIndex="3"/>
+        <Label text="End date*:" styleClass="form-label" GridPane.rowIndex="4"/>
+        <Label text="Kilometers:" styleClass="form-label" GridPane.rowIndex="5"/>
+        <Label text="Purpose*:" styleClass="form-label" GridPane.rowIndex="6"/>
+        <Label text="Status*:" styleClass="form-label" GridPane.rowIndex="7"/>
+
+        <TextField fx:id="txtId"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <TextField fx:id="txtLicensePlate"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+        <TextField fx:id="txtEmployeeId"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+
+        <DatePicker fx:id="dpStartDate"
+                    GridPane.columnIndex="1"
+                    GridPane.rowIndex="3"/>
+
+        <DatePicker fx:id="dpEndDate"
+                    GridPane.columnIndex="1"
+                    GridPane.rowIndex="4"/>
+
+        <TextField fx:id="txtKilometers"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="5"/>
+
+        <TextField fx:id="txtPurpose"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="6"/>
+
+        <ComboBox fx:id="cbStatus"
+                  styleClass="modal-combo"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="7"
+                  maxWidth="Infinity"/>
+
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Save"
+                styleClass="btn-primary"
+                onAction="#save"/>
+
+        <Button text="Cancel"
+                styleClass="btn-secondary"
+                onAction="#cancel"/>
+    </HBox>
+
+    <Label fx:id="lblError" styleClass="error-label"/>
+
+</VBox>

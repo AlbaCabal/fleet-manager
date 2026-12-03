@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.company.controller.EmployeeVehicleController"
+      spacing="20"
+      styleClass="main-container">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Vehicle Reservations"
+           styleClass="page-title"/>
+
+    <!-- FILTERS -->
+    <VBox spacing="10"
+          styleClass="filter-panel">
+
+        <Label text="Check availability" styleClass="section-title" />
+
+        <HBox spacing="10">
+
+            <DatePicker fx:id="dpStartDate"
+                        promptText="Start date*"/>
+
+            <DatePicker fx:id="dpEndDate"
+                        promptText="Completion date*"/>
+
+            <TextField fx:id="txtOffice"
+                       promptText="ID Office*"/>
+
+            <Button text="Search"
+                    onAction="#applyFilter"
+                    styleClass="btn-primary"/>
+
+            <Button text="Clean"
+                    onAction="#clearFilter"
+                    styleClass="btn-secondary"/>
+
+        </HBox>
+
+    </VBox>
+
+    <Label fx:id="lblError" styleClass="error-label"/>
+
+    <!-- TABLE -->
+    <TableView fx:id="tableVehicles"
+               styleClass="data-table"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colLicensePlate"
+                         text="License plate"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colModel"
+                         text="Model"
+                         prefWidth="180"/>
+
+            <TableColumn fx:id="colMileage"
+                         text="Kilometers"
+                         prefWidth="100"/>
+
+            <TableColumn fx:id="colSeats"
+                         text="Seats"
+                         prefWidth="100"/>
+
+            <TableColumn fx:id="colFuelType"
+                         text="Fuel"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colTransmissionType"
+                         text="Transmission"
+                         prefWidth="120"/>
+
+            <TableColumn fx:id="colOfficeId"
+                         text="Office"
+                         prefWidth="100"/>
+
+        </columns>
+
+    </TableView>
+
+    <!-- RESERVATION -->
+    <HBox spacing="10">
+
+        <Button fx:id="btnReserve"
+                text="Reserve vehicle"
+                onAction="#onReserve"
+                styleClass="btn-primary"/>
+
+    </HBox>
+
+</VBox>

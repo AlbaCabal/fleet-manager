@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.company.controller.MenuController"
+            styleClass="main-container">
+
+    <top>
+        <HBox fx:id="menuBar"
+              alignment="CENTER_LEFT"
+              styleClass="navbar">
+
+            <Button text="My Profile"
+                    onAction="#goProfile"
+                    styleClass="navbar-button"/>
+
+            <Button text="Vehicles"
+                    onAction="#goVehicles"
+                    styleClass="navbar-button"/>
+
+            <Button text="Reservations"
+                    onAction="#goReservations"
+                    styleClass="navbar-button"/>
+
+            <Button text="Notifications"
+                    onAction="#goNotifications"
+                    styleClass="navbar-button"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="Logout"
+                    onAction="#goLogout"
+                    styleClass="btn-danger"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox fx:id="contentArea"
+              alignment="CENTER"
+              spacing="20"/>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15"
+      styleClass="modal-card"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.company.controller.VehicleModalController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20"/>
+    </padding>
+
+    <Label fx:id="lblTitle" styleClass="modal-title"/>
+
+    <GridPane hgap="12" vgap="10">
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="160"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="License plate*:" styleClass="form-label" GridPane.rowIndex="0"/>
+        <Label text="Model*:" styleClass="form-label" GridPane.rowIndex="1"/>
+        <Label text="Kilometers*:" styleClass="form-label" GridPane.rowIndex="2"/>
+        <Label text="Seats*:" styleClass="form-label" GridPane.rowIndex="3"/>
+        <Label text="Fuel*:" styleClass="form-label" GridPane.rowIndex="4"/>
+        <Label text="Available*:" styleClass="form-label" GridPane.rowIndex="5"/>
+        <Label text="Transmission*:" styleClass="form-label" GridPane.rowIndex="6"/>
+        <Label text="Office*:" styleClass="form-label" GridPane.rowIndex="7"/>
+
+        <TextField fx:id="txtLicensePlate"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <TextField fx:id="txtModel"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+        <TextField fx:id="txtMileage"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+
+        <TextField fx:id="txtSeats"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="3"/>
+
+        <ComboBox fx:id="cbFuelType"
+                  styleClass="modal-combo"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="4"
+                  maxWidth="Infinity"/>
+
+        <ComboBox fx:id="cbAvailable"
+                  styleClass="modal-combo"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="5"
+                  maxWidth="Infinity"/>
+
+        <ComboBox fx:id="cbTransmissionType"
+                  styleClass="modal-combo"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="6"
+                  maxWidth="Infinity"/>
+
+        <TextField fx:id="txtOfficeId"
+                   styleClass="modal-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="7"/>
+
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Save"
+                styleClass="btn-primary"
+                onAction="#save"/>
+
+        <Button text="Cancel"
+                styleClass="btn-secondary"
+                onAction="#cancel"/>
+    </HBox>
+
+    <Label fx:id="lblError" styleClass="error-label"/>
+
+</VBox>

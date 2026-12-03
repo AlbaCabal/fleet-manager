@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local configuration (credentials)
+src/main/resources/config.properties
+
+# OS
+.DS_Store
+Thumbs.db

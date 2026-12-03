@@ -1,0 +1,5 @@
+# Copy this file to config.properties (same folder) and fill in your own values.
+db.host=localhost:3306
+db.name=fleetManager
+db.user=your_user
+db.password=your_password
